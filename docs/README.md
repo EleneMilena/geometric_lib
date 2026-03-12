@@ -1,4 +1,4 @@
-# Math formulas
+﻿# Math formulas
 ## Area
 - Circle: S = πR²
 - Rectangle: S = ab
@@ -9,4 +9,4 @@
 - Rectangle: P = 2a + 2b
 - Square: P = 4a
 
-# Some change for Lesson 6 practice
+# Some change for Lesson 6 practice 
